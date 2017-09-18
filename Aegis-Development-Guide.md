@@ -35,7 +35,7 @@ This is done so you would be able to remotely access the online MySQL database f
 
 https://www.digitalocean.com/community/tutorials/a-basic-mysql-tutorial
 
-This is a tutorial for basic MySQL commands performed through console.
+This is a tutorial for basic MySQL commands performed through console. This step is optional and you can just create a database once you are able to connect to your remote MySQL Server through Workbench.
 
 ### Step 3.4: Connecting to Your Remote MySQL Server Through Workbench ###
 
@@ -47,10 +47,10 @@ This is a tutorial for basic MySQL commands performed through console.
 6. Leave "MySQL Hostname" and "MySQl Server Port" to their default values, "127.0.0.1" and "3306" respectively
 7. Change Username to the created user in Step 3.2
 8. Set MySQL User Password -> Store in vault
-9. Set the Default Schema to the created schema/database in Step 3.3
+9. Set the Default Schema to the created schema/database in Step 3.3 (this step is optional as well)
 10. Test the Connection -> OK
 
-You can now access and perform commands to your remote MySQL server through Workbench.
+You can now access and perform commands to your remote MySQL server through Workbench. If you have skipped creating a database in Step 3.3, you can just run the MySQL Script "aegis-mysql-script.sql" in the "database" folder of this repository in order to initialize the project's database.
 
 ## Step 4: Link your Django Project to your MySQL Database ##
 
