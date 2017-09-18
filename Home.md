@@ -1,5 +1,3 @@
-# Aegis Development Guide #
-
 ## Step 1: Writing your first Django Project ##
 
 https://docs.djangoproject.com/en/1.11/intro/tutorial01/
