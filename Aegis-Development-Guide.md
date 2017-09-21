@@ -1,4 +1,4 @@
-## Step 1: Writing your first Django Project ##
+## Step 1: Writing Your First Django Project ##
 
 https://docs.djangoproject.com/en/1.11/intro/tutorial01/
 
@@ -19,7 +19,7 @@ https://github.com/mixxorz/deploy-workshop/blob/master/notes/2-deploying-your-ve
 
 This guide is not restricted to Digital Ocean as it also applies to all Linux-based web servers such as Amazon Web Services. The reason why we setup the initial Django project through Digital Ocean and not through Heroku, is that so we would be able to deploy a remote database for storing all of the data sets required by the project, as Digital Ocean is more flexible in terms of scalability, as well as to create an "always-on" environment for our web scrapers to run in. 
 
-## Step 3: Setting up a remote MySQL Database in Digital Ocean ##
+## Step 3: Setting up a Remote MySQL Server in Digital Ocean ##
 
 ### Step 3.1: Installing MySQL in Ubuntu 16.04 ###
 
@@ -52,7 +52,7 @@ This is a tutorial for basic MySQL commands performed through console. This step
 
 You can now access and perform commands to your remote MySQL server through Workbench. If you have skipped creating a database in Step 3.3, you can just run the MySQL Script "aegis-mysql-script.sql" in the "database" folder of this repository in order to initialize the project's database.
 
-## Step 4: Link your Django Project to your MySQL Database ##
+## Step 4: Link Your Django Project to your MySQL Database ##
 
 https://www.digitalocean.com/community/tutorials/how-to-use-mysql-or-mariadb-with-your-django-application-on-ubuntu-14-04
 
